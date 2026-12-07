@@ -95,7 +95,7 @@
     "fs.realpath": "^1.0.0",
     "functional-red-black-tree": "^1.0.1",
     "get-stream": "^3.0.0",
-    "glob": "^7.2.0",
+    "glob": "^14.0.6",
     "glob-parent": "^5.1.2",
     "globals": "^13.12.1",
     "google-translate-api-x": "^10.7.1",
